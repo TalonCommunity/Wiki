@@ -12,6 +12,7 @@ If intended for public consumption, these Talon user file sets are mostly annouc
 
 The easiest way to control your mouse with Talon is to use an eye tracker. But this is fairly expensive hardware. There are several voice/noise only options in addition to the 'mouse grid' built in to [Talon Community](https://github.com/talonhub/community).
 
+- [Gaze Mouse Grid](https://github.com/adam-edison/talon-gaze-mouse-grid) Best with talon beta, but usable with free if remapping sounds. Combines eye tracking and commands for fast operation.
 - [Dense Mouse Grid](https://github.com/tararoys/dense-mouse-grid/tree/dense_mouse_grid_2/dense_mouse_grid) Less obtrusive overlay combining a letter and number grid to position the mouse.
 - [Flex Mouse Grid](https://github.com/brollin/flex-mouse-grid) Flex Mouse Grid extends the functionality of Dense Mouse Grid.
 - [Alphabet Soup Mouse](https://github.com/tararoys/modified_full_mouse_grid) This mouse overlays a very dense grid of letters onto the screen for very precise mouse placement. Created by Aegis, TimoTimo, and TaraRoys.
