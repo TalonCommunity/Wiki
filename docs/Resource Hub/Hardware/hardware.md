@@ -74,7 +74,7 @@ The customization for foot pedals is more involved than editing Talon files, and
 - [Kinesis Savant Elite 2](https://kinesis-ergo.com/shop/savant-elite2-triple-pedal/) is mechanical and pedals can remap keys at the hardware level. It has 3 buttons.
 - [Xkeys Foot Pedals](https://piengineering.com/collections/footswitches) Several models with customizable mapping to mouse clicks, macros.
 
-With Talon+, the elegato foot pedal can be used as follows:
+With Talon+, the Elgato foot pedal can be used as follows:
 
 ```talon
 deck(pedal_left): print("left pedal")
