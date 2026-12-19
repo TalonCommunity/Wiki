@@ -16,7 +16,7 @@ Talon does not require special configuration for different programming languages
 
 This wiki discusses how to customize Talon's behavior using TalonScript and Python [in the customization section](../Customization/basic_customization.md). For more advanced customization, [see our overview of the Talon framework](../Customization/Talon%20Framework/talon-framework-overview.md). [Talon's official documentation](https://talonvoice.com/docs/reference/talon.html) also includes [the Python API](https://talonvoice.com/docs/reference/python.html) and [how to define and override behavior](https://talonvoice.com/docs/reference/guide.extending.html).
 
-To understand good practices, consider looking at [Community's contributing guidelines](https://github.com/talonhub/community/blob/main/CONTRIBUTING.md) and [Community's more extensive practices document](https://github.com/talonhub/community/blob/main/PRACTICES.md). Also see at [Community's source code](https://github.com/talonhub/community) for examples.
+For information on good practices, look at [Community's contributing guidelines](https://github.com/talonhub/community/blob/main/CONTRIBUTING.md) and [Community's more extensive practices document](https://github.com/talonhub/community/blob/main/PRACTICES.md). Also see at [Community's source code](https://github.com/talonhub/community) for examples.
 
 ### Where can I get helpful Talon extensions and integrations?
 
