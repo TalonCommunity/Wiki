@@ -6,7 +6,7 @@ sidebar_position: 2
 
 ### What can I say?
 
-Checkout the [common commands](../Basic%20Usage/basic_usage) to get started using Talon.
+Check out the [common commands](../Basic%20Usage/basic_usage) to get started using Talon.
 
 ### How can I code in different languages with Talon?
 
