@@ -102,40 +102,13 @@ Saying `help special keys` shows spoken forms for other keys you can `press`, su
 
 Function keys, like <kbd>f1</kbd>, can be dictated by saying `f` and then the key number.
 
-### Dictation Mode Editing and Navigation
-
-Dictation mode provides some convenience commands for editing and navigating text.
-
-| Command                                                 | Description                                                                          |
-| ------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| `scratch that`                                          | delete the last dictated phrase assuming the cursor has not moved after dictating it |
-| `select that`                                           | select the last dictated phrase assuming the cursor has not moved after dictating it |
-| `go line start`                                         | move the cursor to the start of the line                                             |
-| `go line end`                                           | move the cursor to the end of the line                                               |
-| `go up <number_small> (line or lines)`                  | move the cursor up the specified number of lines                                     |
-| `go down <number_small> (line or lines)`                | move the cursor down the specified number of lines                                   |
-| `go left <number_small> (word or words)`                | move the cursor left the specified number of words                                   |
-| `go right <number_small> (word or words)`               | move the cursor right the specified number of words                                  |
-| `go left <number_small> (character or characters)`      | move the cursor left the specified number of characters                              |
-| `go right <number_small> (character or characters)`     | move the cursor right the specified number of characters                             |
-| `select left <number_small> (word or words)`            | select the specified number of words to the left                                     |
-| `select right <number_small> (word or words)`           | select the specified number of words to the right                                    |
-| `select left <number_small> (character or characters)`  | select the specified number of characters to the left                                |
-| `select right <number_small> (character or characters)` | select the specified number of characters to the right                               |
-| `clear left <number_small> (word or words)`             | delete the specified number of words to the left                                     |
-| `clear right <number_small> (word or words)`            | delete the specified number of words to the right                                    |
-| `clear left <number_small> (character or characters)`   | delete the specified number of characters to the left                                |
-| `clear right <number_small> (character or characters)`  | delete the specified number of characters to the right                               |
-
-For example, saying `go up 10 lines` moves the cursor up 10 lines.
-
-### Command Mode Editing and Navigation
+### Editing and Navigation
 
 #### Edit/Navigation Actions and Modifiers
 
-Command mode provides flexible editing and navigation commands.
+Saying an action name followed by a modifier applies the action to the modifier's target. For instance, saying `select line` selects the current line. A number between 1 and 99 can be dictated between the name of an action and a repeatable modifier to apply that modifier the specified number of times. For instance, saying `clear 3 right` deletes the three characters to the right of the cursor.
 
-Saying an action name followed by a modifier applies the action to the modifier's target. For instance, saying `select line` selects the current line. A number between 1 and 99 can be dictated between the name of an action and a repeatable modifier to apply that modifier the specified number of times. For instance, saying `copy 3 right` copies the three characters to the right of the cursor.
+##### Command Mode Edit/Navigation Actions and Modifiers
 
 | Action    | Description                                       |
 | --------- | ------------------------------------------------- |
@@ -169,6 +142,38 @@ Saying an action name followed by a modifier applies the action to the modifier'
 | down                | lines down starting at the cursor                  |
 | left                | characters to the left of the cursor               |
 | right               | characters to the right of the cursor              |
+
+##### Dictation Mode Edit/Navigation Actions and Modifiers
+
+| Action    | Description                                       |
+| --------- | ------------------------------------------------- |
+| select    | select the target                                 |
+| clear     | delete the target                                 |
+
+| Repeatable Modifier | The action gets applied to the specified number of |
+| ------------------- | -------------------------------------------------- |
+| word left           | words to the left of the cursor                    |
+| word right          | words to the right of the cursor                   |
+| up                  | lines up starting at the cursor                    |
+| down                | lines down starting at the cursor                  |
+| left                | characters to the left of the cursor               |
+| right               | characters to the right of the cursor              |:
+
+### Dictation Mode Editing and Navigation
+
+Dictation has the following additional editing and navigation commands.
+
+| Command                                                 | Description                                                                          |
+| ------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| `scratch that`                                          | delete the last dictated phrase assuming the cursor has not moved after dictating it |
+| `select that`                                           | select the last dictated phrase assuming the cursor has not moved after dictating it |
+| `go line start`                                         | move the cursor to the start of the line                                             |
+| `go line end`                                           | move the cursor to the end of the line                                               |
+
+
+### Command Mode Editing and Navigation
+
+Command mode has the following additional editing and navigation commands.
 
 #### Scrolling
 
