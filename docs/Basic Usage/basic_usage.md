@@ -165,7 +165,6 @@ You can say 'go', a number between 1 and 99, and then a repeatable modifier to m
 
 In command mode, leaving out the number is equivalent to saying "one". For instance, saying `go word left` moves the cursor one word to the left.
 
-
 ### Dictation Mode Editing and Navigation
 
 Dictation has the following additional editing and navigation commands.
