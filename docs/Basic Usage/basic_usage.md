@@ -159,7 +159,10 @@ Saying an action name followed by a modifier applies the action to the modifier'
 | left                | characters to the left of the cursor               |
 | right               | characters to the right of the cursor              |
 
+#### Go Command
+You can say 'go', a number between 1 and 99, and then a repeatable modifier to move the cursor in the direction given by the modifier the given number of times. For instance, you can say `go five left` to move the cursor five characters to the left and `go ten up` to move the cursor up 10 lines. 
 
+In command mode, the leaving out the number is equivalent to saying "one". For instance, saying `go word left` moves the cursor one word to the left.
 
 ### Dictation Mode Editing and Navigation
 
