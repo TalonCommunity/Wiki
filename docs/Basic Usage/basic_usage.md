@@ -145,10 +145,10 @@ Saying an action name followed by a modifier applies the action to the modifier'
 
 ##### Dictation Mode Edit/Navigation Actions and Modifiers
 
-| Action    | Description                                       |
-| --------- | ------------------------------------------------- |
-| select    | select the target                                 |
-| clear     | delete the target                                 |
+| Action | Description       |
+| ------ | ----------------- |
+| select | select the target |
+| clear  | delete the target |
 
 | Repeatable Modifier | The action gets applied to the specified number of |
 | ------------------- | -------------------------------------------------- |
@@ -160,7 +160,8 @@ Saying an action name followed by a modifier applies the action to the modifier'
 | right               | characters to the right of the cursor              |
 
 #### Go Command
-You can say 'go', a number between 1 and 99, and then a repeatable modifier to move the cursor in the direction given by the modifier the given number of times. For instance, you can say `go five left` to move the cursor five characters to the left and `go ten up` to move the cursor up 10 lines. 
+
+You can say 'go', a number between 1 and 99, and then a repeatable modifier to move the cursor in the direction given by the modifier the given number of times. For instance, you can say `go five left` to move the cursor five characters to the left and `go ten up` to move the cursor up 10 lines.
 
 In command mode, the leaving out the number is equivalent to saying "one". For instance, saying `go word left` moves the cursor one word to the left.
 
@@ -168,13 +169,12 @@ In command mode, the leaving out the number is equivalent to saying "one". For i
 
 Dictation has the following additional editing and navigation commands.
 
-| Command                                                 | Description                                                                          |
-| ------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| `scratch that`                                          | delete the last dictated phrase assuming the cursor has not moved after dictating it |
-| `select that`                                           | select the last dictated phrase assuming the cursor has not moved after dictating it |
-| `go line start`                                         | move the cursor to the start of the line                                             |
-| `go line end`                                           | move the cursor to the end of the line                                               |
-
+| Command         | Description                                                                          |
+| --------------- | ------------------------------------------------------------------------------------ |
+| `scratch that`  | delete the last dictated phrase assuming the cursor has not moved after dictating it |
+| `select that`   | select the last dictated phrase assuming the cursor has not moved after dictating it |
+| `go line start` | move the cursor to the start of the line                                             |
+| `go line end`   | move the cursor to the end of the line                                               |
 
 ### Command Mode Editing and Navigation
 
