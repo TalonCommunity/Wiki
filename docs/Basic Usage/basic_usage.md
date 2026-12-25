@@ -157,7 +157,9 @@ Saying an action name followed by a modifier applies the action to the modifier'
 | up                  | lines up starting at the cursor                    |
 | down                | lines down starting at the cursor                  |
 | left                | characters to the left of the cursor               |
-| right               | characters to the right of the cursor              |:
+| right               | characters to the right of the cursor              |
+
+
 
 ### Dictation Mode Editing and Navigation
 
